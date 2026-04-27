@@ -1,0 +1,27 @@
+# API Keys - NEVER commit these!
+config/api-keys.env
+*.env
+!*.env.template
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Log files
+*.log
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Editor specific
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+tmp/
+temp/
